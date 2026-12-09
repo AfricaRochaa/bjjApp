@@ -406,7 +406,7 @@ with st.sidebar:
     
     modelo_seleccionado = st.selectbox(
         "Motor LLM (Inferencia)",
-        options=["Google Gemini Flash", "Groq (Llama 3.3 70B Versatile)"],
+        options=["Google Gemini Flash", "Groq"],
         index=0,
         help="Permite comparar latencia, estilo de respuesta y razonamiento entre diferentes arquitecturas."
     )
@@ -460,8 +460,8 @@ with st.sidebar:
     * **LLM en uso:** `{motor_nombre}`
     * **Top-K Chunks:** `{top_k}`
     * **Vector Store:** ChromaDB (Persistente)
-    * **Modelo Embeddings:** `all-MiniLM-L6-v2`
-    * **Reglamento:** IBJJF Oficial v6.1
+    * **Modelo Embeddings:** `paraphrase-multilingual-MiniLM-L12-v2`
+    * **Reglamento:** IBJJF Oficial v6.0
     """)
     
     if st.button("🔄 Reiniciar Consulta", use_container_width=True):
